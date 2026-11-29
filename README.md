@@ -185,7 +185,7 @@ EL USUARIO ASUME TODA RESPONSABILIDAD LEGAL.
 |-------|----------------|
 | 🐛 **[Issues](https://github.com/NeoRick007/pro-network-sniffer/issues)** | Reportar bugs, pedir features, preguntar dudas técnicas |
 | 💡 **[Discussions](https://github.com/NeoRick007/pro-network-sniffer/discussions)** | Ideas, sugerencias, mostrar casos de uso, charla general |
-| 📧 **Email** | Contacto directo: `ricardo.rodriguez.fuentes@proton.me` |
+| 📧 **Email** | Contacto directo: `neo1868@gmail.com` |
 
 ### 🎯 Cosas en las que puedes ayudar
 
