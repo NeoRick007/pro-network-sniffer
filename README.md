@@ -1,0 +1,150 @@
+# Pro Network Sniffer v2.1.0
+
+> **Análisis de tráfico de red para diagnóstico y auditoría interna**  
+> Autor: Ricardo Rodriguez Fuentes | Fecha: 2026-11-28
+
+---
+
+## 🚀 Inicio Rápido
+
+### Requisitos previos
+| Requisito | Acción |
+|-----------|--------|
+| Windows 10/11 (64 bits) | ✅ Ya lo tienes |
+| **Npcap** instalado | Descargar de <https://npcap.com> → marcar **"Install Npcap in WinPcap API-compatible Mode"** |
+| **Permisos de Administrador** | Usar el lanzador `run_sniffer_admin.bat` (hace todo automático) |
+
+### Ejecutar
+1. Copia la carpeta `dist/` a tu PC/USB
+2. **Doble clic en `run_sniffer_admin.bat`**
+3. Acepta la ventana UAC ("Sí, permitir cambios")
+4. ¡Listo! Se abre la interfaz gráfica
+
+---
+
+## ✨ Características Principales
+
+- **Captura TODO el tráfico** — Sin filtro BPF a nivel de driver, filtrado post-captura en UI
+- **Clasificación inteligente** — 20 categorías: Imagen, Video, Audio, Documento, Comprimido, Ejecutable, Mensajería, DNS, HTTP, TLS, etc.
+- **Detección por Magic Bytes** — 25+ firmas binarias (JPEG, PNG, MP4, PDF, ZIP, RAR, EXE, etc.)
+- **Análisis HTTP/FTP/SMB/DNS** — Headers, métodos, filenames, comandos, queries
+- **Reensamblaje TCP** — Reconstruye streams HTTP bidireccionales
+- **Nombres personalizados IP** — Mapeo manual IP→Nombre con persistencia JSON + import/export CSV
+- **Filtros dinámicos por categoría** — Panel lateral con checkboxes + presets (Solo Archivos, Solo Mensajería)
+- **Visualización de contenido** — Ver/guardar imágenes, ver texto/HTML/hex, exportar payloads crudos
+- **Estadísticas en tiempo real** — 5 pestañas: Categorías, Top IPs, DNS, Apps detectadas, Puertos
+- **Tema Claro/Oscuro** — Toggle instantáneo
+- **Detección de Apps** — WhatsApp, Telegram, Discord, etc. por dominios/patrones (solo metadatos, contenido cifrado)
+- **Portable** — `.exe` single-file (~17.8 MB) + launcher `.bat` con auto-elevación
+- **Versionado automático** — Backups en `sniffer_versions/`
+
+---
+
+## 📦 Estructura del Proyecto
+
+```
+programacion/
+├── sniffer_pro.py           # Fuente principal (~1550 líneas)
+├── sniffer_v2.py            # Copia desarrollo
+├── icono.jpg / icono.ico    # Assets gráficos
+├── run_sniffer_admin.bat    # Launcher portable con auto-elevación
+├── MANUAL_USUARIO.md        # Manual nivel usuario
+├── MANUAL_USUARIO.docx      # Manual nivel usuario (Word)
+├── MANUAL_TECNICO.md        # Manual nivel técnico/desarrollador
+├── MANUAL_TECNICO.docx      # Manual nivel técnico (Word)
+├── md_to_docx.py            # Conversor Markdown→Word
+├── sniffer_versions/        # Backups versionados
+│   ├── versions.json        # Metadatos
+│   └── sniffer_vX.Y.Z_*.py
+└── dist/                    # Output PyInstaller
+    ├── ProSniffer_v2.1.0.exe
+    └── run_sniffer_admin.bat
+```
+
+---
+
+## 🎯 Capturas de Pantalla
+
+*(Agregar capturas cuando se suba a GitHub)*
+
+---
+
+## 🔧 Desarrollo
+
+### Ejecutar desde fuente
+```bash
+cd programacion
+python sniffer_pro.py
+```
+
+### Verificar sintaxis
+```bash
+python -m py_compile sniffer_pro.py
+```
+
+### Construir .exe (PyInstaller)
+```bash
+pyinstaller --onefile --windowed \
+  --name "ProSniffer_v2.1.0" \
+  --icon=icono.ico \
+  --add-data "sniffer_versions;sniffer_versions" \
+  --add-data "icono.ico;." \
+  --hidden-import=scapy.all \
+  --hidden-import=scapy.layers.http \
+  --hidden-import=scapy.layers.dns \
+  --hidden-import=scapy.layers.dhcp \
+  --hidden-import=scapy.layers.inet \
+  --hidden-import=tkinter \
+  --hidden-import=tkinter.ttk \
+  --hidden-import=tkinter.filedialog \
+  --hidden-import=tkinter.messagebox \
+  --hidden-import=tkinter.colorchooser \
+  sniffer_pro.py
+```
+
+---
+
+## ⚖️ Uso Legal y Ético
+
+> **Este software es para:**
+> - ✅ Auditoría de **tu propia red** (casa, lab, empresa con autorización)
+> - ✅ Diagnóstico de problemas de red
+> - ✅ Análisis de seguridad **autorizado** (pentesting con scope firmado)
+> - ✅ Educación / aprendizaje de protocolos de red
+>
+> **NO usar para:**
+> - ❌ Interceptar tráfico de redes ajenas sin permiso
+> - ❌ Espiar dispositivos de otros usuarios
+> - ❌ Exfiltración de datos
+> - ❌ Cualquier actividad ilegal en tu jurisdicción
+>
+> **Responsabilidad**: El usuario es responsable del uso que haga de esta herramienta.
+
+---
+
+## 📚 Documentación
+
+| Archivo | Descripción |
+|---------|-------------|
+| `MANUAL_USUARIO.md` / `.docx` | Guía completa para usuarios finales |
+| `MANUAL_TECNICO.md` / `.docx` | Referencia para desarrolladores y auditores |
+
+---
+
+## 📜 Licencia
+
+```
+Pro Network Sniffer v2.1.0
+Copyright (c) 2026 Ricardo Rodriguez Fuentes
+
+Uso permitido: Auditoría propia, diagnóstico, pentesting autorizado, educación.
+NO permitido: Intercepción no autorizada, spyware, actividades ilegales.
+EL USUARIO ASUME TODA RESPONSABILIDAD LEGAL.
+```
+
+---
+
+## 📞 Contacto
+
+- **Autor**: Ricardo Rodriguez Fuentes
+- **Versión**: 2.1.0 (2026-11-28)
