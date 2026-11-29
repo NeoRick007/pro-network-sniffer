@@ -1,5 +1,14 @@
 # Pro Network Sniffer v2.1.0
 
+![Version](https://img.shields.io/badge/version-2.1.0-blue)
+![License](https://img.shields.io/badge/license-Custom-orange)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey)
+![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Status](https://img.shields.io/badge/status-En%20desarrollo%20activo-brightgreen)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![Issues](https://img.shields.io/github/issues/NeoRick007/pro-network-sniffer)
+![Stars](https://img.shields.io/github/stars/NeoRick007/pro-network-sniffer?style=social)
+
 > **Análisis de tráfico de red para diagnóstico y auditoría interna**  
 > Autor: Ricardo Rodriguez Fuentes | Fecha: 2026-11-28
 
@@ -152,6 +161,10 @@ EL USUARIO ASUME TODA RESPONSABILIDAD LEGAL.
 ---
 
 ## 🤝 Comunidad y Contribuciones
+
+![Discussions](https://img.shields.io/github/discussions/NeoRick007/pro-network-sniffer)
+![Contributors](https://img.shields.io/github/contributors/NeoRick007/pro-network-sniffer)
+![Last Commit](https://img.shields.io/github/last-commit/NeoRick007/pro-network-sniffer)
 
 > **Este proyecto está en constante mejora.**  
 > Si usas la herramienta, encuentras un bug, tienes una idea o simplemente quieres saludar: **¡tu feedback es bienvenido!**
