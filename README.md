@@ -148,3 +148,33 @@ EL USUARIO ASUME TODA RESPONSABILIDAD LEGAL.
 
 - **Autor**: Ricardo Rodriguez Fuentes
 - **Versión**: 2.1.0 (2026-11-28)
+
+---
+
+## 🤝 Comunidad y Contribuciones
+
+> **Este proyecto está en constante mejora.**  
+> Si usas la herramienta, encuentras un bug, tienes una idea o simplemente quieres saludar: **¡tu feedback es bienvenido!**
+
+### 💬 ¿Cómo participar?
+
+| Canal | Para qué sirve |
+|-------|----------------|
+| 🐛 **[Issues](https://github.com/NeoRick007/pro-network-sniffer/issues)** | Reportar bugs, pedir features, preguntar dudas técnicas |
+| 💡 **[Discussions](https://github.com/NeoRick007/pro-network-sniffer/discussions)** | Ideas, sugerencias, mostrar casos de uso, charla general |
+| 📧 **Email** | Contacto directo: `ricardo.rodriguez.fuentes@proton.me` |
+
+### 🎯 Cosas en las que puedes ayudar
+
+- **Probar en distintos entornos** (Windows 10/11, distintas redes, con/sin Npcap)
+- **Reportar falsos positivos/negativos** en la clasificación de protocolos
+- **Sugerir nuevas categorías** o magic bytes para detección de archivos
+- **Mejorar la UI/UX** (temas, atajos, accesibilidad)
+- **Documentación**: traducir, corregir, añadir ejemplos
+- **Compartir el proyecto** si te resulta útil ⭐
+
+### 🙏 Agradecimientos
+
+Gracias a todos los que prueban, reportan y sugieren. Cada mensaje ayuda a que **Pro Network Sniffer** sea más robusto y útil para la comunidad.
+
+> **¿Te gustó el proyecto?** Dale una ⭐ en el repo — motiva a seguir mejorando.
