@@ -16,6 +16,16 @@
 
 ## 🚀 Inicio Rápido
 
+### 📥 Descargar el Ejecutable (Recomendado)
+
+> **El ejecutable portable está en la carpeta `dist/` del repositorio.**
+
+| Opción | Descripción |
+|--------|-------------|
+| **📦 Release** | Ve a [Releases](https://github.com/NeoRick007/pro-network-sniffer/releases) → descarga `ProSniffer_v2.1.0.exe` + `run_sniffer_admin.bat` |
+| **📁 Directo** | Navega a la carpeta [`dist/`](https://github.com/NeoRick007/pro-network-sniffer/tree/main/dist) → clic en `ProSniffer_v2.1.0.exe` → **Raw** → guarda |
+| **🔧 Clonar todo** | `git clone https://github.com/NeoRick007/pro-network-sniffer.git` → usa `dist/ProSniffer_v2.1.0.exe` |
+
 ### Requisitos previos
 | Requisito | Acción |
 |-----------|--------|
@@ -24,7 +34,7 @@
 | **Permisos de Administrador** | Usar el lanzador `run_sniffer_admin.bat` (hace todo automático) |
 
 ### Ejecutar
-1. Copia la carpeta `dist/` a tu PC/USB
+1. Copia los archivos de `dist/` (`ProSniffer_v2.1.0.exe` + `run_sniffer_admin.bat`) a tu PC/USB
 2. **Doble clic en `run_sniffer_admin.bat`**
 3. Acepta la ventana UAC ("Sí, permitir cambios")
 4. ¡Listo! Se abre la interfaz gráfica
