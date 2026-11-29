@@ -9,9 +9,9 @@ htmlcov/
 
 # Build / Distribution
 build/
-dist/
 *.spec
-*.exe
+# dist/ se incluye intencionalmente para distribuir el .exe portable
+# *.exe se permite en dist/ para el ejecutable portable
 
 # Virtual environments
 venv/
